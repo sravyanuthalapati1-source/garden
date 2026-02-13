@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Virtual Garden Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1><!DOCTYPE html>
+<html>
+<head>
+    <title>Virtual Garden Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>🌿 Virtual Garden Planner🌿</h1>
+
+    <div class="controls">
+
+        <input type="number" id="rows" placeholder="Rows" min="1">
+        <input type="number" id="cols" placeholder="Columns" min="1">
+
+        <button onclick="createGarden()">Create Garden</button>
+        <button onclick="resetGarden()">Reset Garden</button>
+        <button onclick="saveGarden()">Save Garden</button>
+        <button onclick="loadGarden()">Load Garden</button>
+
+        <br><br>
+
+        <select id="plantSelect">
+            <option value="🌱" data-cost="10">Tulasi</option>
+            <option value="🌹" data-cost="20">Rose</option>
+            <option value="🥕" data-cost="15">Carrot</option>
+            <option value="🌻" data-cost="25">Sunflower</option>
+        </select>
+
+        <h3>Total Cost: ₹<span id="totalCost">0</span></h3>
+
+    </div>
+
+    <div id="garden"></div>
+
+    <script src="script.js"></script>
+</body>
+</html> 
+
+    
